@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Imatges de les pràctiques de laboratori.">
+  <title>Galeria | Xavier Herrero</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="salta" href="#contingut">Salta al contingut</a>
+ 
+  <!-- Capçalera i navegació, comunes a totes les pàgines -->
+  <header class="capcalera">
+    <div class="contenidor barra">
+      <a class="marca" href="index.html">Xavier Herrero</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="galeria.html" aria-current="page">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="tema" aria-pressed="false">Tema fosc</button>
+    </div>
+  </header>
+ 
+  <!-- Contingut principal -->
+  <main id="contingut" class="contenidor">
+    <h1>Galeria</h1>
+    <p>Captures simulades dels meus projectes de laboratori. Prem una imatge per ampliar-la.</p>
+    <div class="galeria">
+      <figure>
+        <button type="button" class="ampliar">
+          <img src="img/galeria-1.png" alt="Tauler de Wazuh amb comptadors, gràfic d'alertes per hora i llista d'agents" width="1200" height="900">
+        </button>
+        <figcaption>Tauler del SIEM</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="ampliar">
+          <img src="img/galeria-2.png" alt="Llista d'esdeveniments de Wazuh classificats per nivell de gravetat" width="1200" height="900">
+        </button>
+        <figcaption>Alertes de seguretat</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="ampliar">
+          <img src="img/galeria-3.png" alt="Registre d'un honeypot Cowrie amb intents d'accés per SSH" width="1200" height="900">
+        </button>
+        <figcaption>Honeypot</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="ampliar">
+          <img src="img/galeria-4.png" alt="Resultat de Nmap amb els ports oberts de dos servidors" width="1200" height="900">
+        </button>
+        <figcaption>Escaneig de xarxa</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="ampliar">
+          <img src="img/galeria-5.png" alt="Informe de vulnerabilitats agrupades per severitat" width="1200" height="900">
+        </button>
+        <figcaption>Vulnerabilitats</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="ampliar">
+          <img src="img/galeria-6.png" alt="Llista de paquets capturats amb protocols TCP, HTTP i TLS" width="1200" height="900">
+        </button>
+        <figcaption>Anàlisi de trànsit</figcaption>
+      </figure>
+    </div>
+    <dialog id="visor" aria-label="Imatge ampliada">
+      <form method="dialog"><button class="boto">Tanca</button></form>
+    </dialog>
+  </main>
+ 
+  <!-- Peu comú -->
+  <footer class="peu">
+    <p>&copy; 2026 Xavier Herrero · M0373 · <a href="contacte.html">Contacte</a></p>
+  </footer>
+</body>
+</html>

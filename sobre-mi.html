@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formació i competències de Xavier Herrero.">
+  <title>Sobre mi | Xavier Herrero</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="salta" href="#contingut">Salta al contingut</a>
+ 
+  <!-- Capçalera i navegació, comunes a totes les pàgines -->
+  <header class="capcalera">
+    <div class="contenidor barra">
+      <a class="marca" href="index.html">Xavier Herrero</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html" aria-current="page">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="tema" aria-pressed="false">Tema fosc</button>
+    </div>
+  </header>
+ 
+  <!-- Contingut principal -->
+  <main id="contingut" class="contenidor">
+    <h1>Sobre mi</h1>
+    <section>
+      <h2>Trajectòria</h2>
+      <p>Vaig començar muntant ordinadors i configurant el router de casa. La curiositat per saber qui s'hi podia connectar em va portar cap a la seguretat. El meu objectiu és treballar en un equip de defensa i monitoratge.</p>
+      <ol>
+        <li>Primers passos: muntatge d'equips i xarxa domèstica</li>
+        <li>Actualitat: cicle d'Administració de Sistemes Informàtics en Xarxa (ASIX)</li>
+        <li>Següent objectiu: especialització en ciberseguretat</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Competències</h2>
+      <!-- El contenidor permet desplaçar la taula en pantalles petites -->
+      <div class="taula-scroll" tabindex="0" role="region" aria-label="Taula de competències">
+        <table>
+          <caption>Nivell actual de les meves competències</caption>
+          <thead>
+            <tr><th scope="col">Tecnologia</th><th scope="col">Nivell</th><th scope="col">On l'he après</th></tr>
+          </thead>
+          <tbody>
+          <tr><th scope="row">Linux (Debian, Ubuntu)</th><td>Intermedi</td><td>Classe i laboratori propi</td></tr>
+          <tr><th scope="row">Xarxes TCP/IP</th><td>Intermedi</td><td>Classe</td></tr>
+          <tr><th scope="row">Windows Server</th><td>Bàsic</td><td>Classe</td></tr>
+          <tr><th scope="row">pfSense</th><td>Bàsic</td><td>Laboratori propi</td></tr>
+          <tr><th scope="row">Wireshark</th><td>Bàsic</td><td>Classe i laboratori propi</td></tr>
+          <tr><th scope="row">Bash</th><td>Bàsic</td><td>Autoaprenentatge</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+ 
+  <!-- Peu comú -->
+  <footer class="peu">
+    <p>&copy; 2026 Xavier Herrero · M0373 · <a href="contacte.html">Contacte</a></p>
+  </footer>
+</body>
+</html>

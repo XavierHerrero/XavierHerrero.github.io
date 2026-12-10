@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulari de contacte de Xavier Herrero.">
+  <title>Contacte | Xavier Herrero</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="salta" href="#contingut">Salta al contingut</a>
+
+  <!-- Capçalera i navegació, comunes a totes les pàgines -->
+  <header class="capcalera">
+    <div class="contenidor barra">
+      <a class="marca" href="index.html">Xavier Herrero</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html" aria-current="page">Contacte</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="tema" aria-pressed="false">Tema fosc</button>
+    </div>
+  </header>
+
+  <!-- Contingut principal -->
+  <main id="contingut" class="contenidor">
+    <h1>Contacte</h1>
+    <p>Tots els camps són obligatoris (*). Formulari demostratiu: l'enviament real no està configurat.</p>
+    <form id="formulari" class="formulari">
+      <div class="camp">
+        <label for="nom">Nom i cognoms *</label>
+        <input type="text" id="nom" name="nom" required aria-describedby="ajuda-nom" minlength="3" maxlength="60" pattern="[A-Za-zÀ-ÿ·'’ \-]+" autocomplete="name" placeholder="Anna Puig Soler">
+        <small id="ajuda-nom">De 3 a 60 caràcters: lletres, espais, apòstrofs i guions.</small>
+      </div>
+      <div class="camp">
+        <label for="email">Adreça electrònica *</label>
+        <input type="email" id="email" name="email" required aria-describedby="ajuda-email" maxlength="80" pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}" autocomplete="email" placeholder="nom@exemple.cat">
+        <small id="ajuda-email">Format: nom@domini.cat</small>
+      </div>
+      <div class="camp ample">
+        <label for="assumpte">Assumpte *</label>
+        <input type="text" id="assumpte" name="assumpte" required aria-describedby="ajuda-assumpte" minlength="5" maxlength="80" placeholder="Proposta de col·laboració">
+        <small id="ajuda-assumpte">De 5 a 80 caràcters.</small>
+      </div>
+      <div class="camp ample">
+        <label for="missatge">Missatge *</label>
+        <textarea id="missatge" name="missatge" required aria-describedby="ajuda-missatge" rows="6" minlength="20" maxlength="600" placeholder="Escriu el teu missatge"></textarea>
+        <small id="ajuda-missatge">De 20 a 600 caràcters.</small>
+      </div>
+      <button type="submit" class="boto">Envia</button>
+      <p id="resultat" class="ample" role="status"></p>
+    </form>
+  </main>
+
+  <!-- Peu comú -->
+  <footer class="peu">
+    <p>&copy; 2026 Xavier Herrero · M0373 · <a href="contacte.html">Contacte</a></p>
+  </footer>
+</body>
+</html>

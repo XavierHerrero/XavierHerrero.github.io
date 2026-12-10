@@ -1,0 +1,123 @@
+/* ===== Variables de color ===== */
+:root {
+  --fons: #f8fafc;
+  --caixa: #ffffff;
+  --text: #1e293b;
+  --primari: #1d4ed8;
+  --sobre-primari: #ffffff;
+  --vora: #64748b;
+  --error: #b91c1c;
+}
+:root[data-tema="fosc"] {
+  --fons: #0f172a;
+  --caixa: #1e293b;
+  --text: #f1f5f9;
+  --primari: #93c5fd;
+  --sobre-primari: #0f172a;
+  --vora: #94a3b8;
+  --error: #fca5a5;
+}
+
+/* ===== Base i layout ===== */
+* { box-sizing: border-box; }
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--fons);
+}
+main { flex: 1; }
+img { max-width: 100%; height: auto; }
+h1 { font-size: 2.5rem; line-height: 1.2; }
+a { color: var(--primari); }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.contenidor { width: 92%; max-width: 1100px; margin: 0 auto; padding: 1.5rem 0; }
+.salta { position: absolute; left: -999px; }
+.salta:focus { left: 1rem; top: 1rem; padding: 0.5rem; background: var(--caixa); z-index: 10; }
+
+/* ===== Capçalera, menú i peu ===== */
+.capcalera, .peu { background: #0f172a; color: #ffffff; }
+.barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.marca { font-size: 1.3rem; font-weight: bold; }
+.capcalera a, .peu a { color: #ffffff; }
+.menu { display: flex; gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
+.menu a { display: block; padding: 0.5rem 0.8rem; border-radius: 6px; text-decoration: none; }
+.menu a:hover, .menu a[aria-current="page"] { background: #1d4ed8; }
+#tema { padding: 0.4rem 0.8rem; font: inherit; color: #ffffff; background: transparent; border: 1px solid #ffffff; border-radius: 6px; cursor: pointer; }
+.peu { padding: 1rem; text-align: center; }
+
+/* ===== Blocs de contingut ===== */
+.presentacio { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.presentacio img { width: 240px; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.columnes { display: flex; gap: 2rem; }
+.columnes article { flex: 3; }
+.columnes aside { flex: 1; padding: 1rem; background: var(--caixa); border-left: 4px solid var(--primari); }
+.boto { display: inline-block; padding: 0.7rem 1.4rem; font: inherit; text-decoration: none; color: var(--sobre-primari); background: var(--primari); border: 0; border-radius: 6px; cursor: pointer; }
+.boto:hover { filter: brightness(1.15); }
+.targetes { display: flex; flex-wrap: wrap; gap: 1rem; }
+.targeta { flex: 1 1 280px; padding: 1.2rem; background: var(--caixa); border: 1px solid var(--vora); border-radius: 10px; transition: transform 0.3s; }
+.targeta:hover { transform: translateY(-4px); }
+
+/* ===== Galeria (Flexbox) ===== */
+.galeria { display: flex; flex-wrap: wrap; gap: 1rem; }
+.galeria figure { position: relative; flex: 0 0 calc((100% - 2rem) / 3); margin: 0; overflow: hidden; border-radius: 10px; }
+.ampliar { display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in; }
+.ampliar:focus-visible { outline-offset: -4px; }
+.galeria img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.4s; }
+.galeria figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 0.6rem; color: #ffffff; background: rgba(0, 0, 0, 0.75); opacity: 0; transition: opacity 0.3s; pointer-events: none; }
+.galeria figure:hover img, .galeria figure:focus-within img { transform: scale(1.08); }
+.galeria figure:hover figcaption, .galeria figure:focus-within figcaption { opacity: 1; }
+#visor { max-width: 90vw; border: 0; border-radius: 10px; color: var(--text); background: var(--caixa); }
+#visor img { display: block; max-height: 75vh; margin-top: 0.5rem; }
+#visor::backdrop { background: rgba(0, 0, 0, 0.8); }
+
+/* ===== Taula ===== */
+.taula-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--caixa); }
+caption { padding: 0.5rem; font-weight: bold; text-align: left; }
+th, td { padding: 0.8rem 1rem; border: 1px solid var(--vora); text-align: left; }
+thead th { color: var(--sobre-primari); background: var(--primari); }
+tbody tr:nth-child(even) { background: var(--fons); }
+tbody tr:hover { background: var(--primari); color: var(--sobre-primari); }
+
+/* ===== Formulari ===== */
+.formulari { display: flex; flex-wrap: wrap; gap: 1rem; }
+.camp { display: flex; flex: 1 1 300px; flex-direction: column; }
+.ample { flex-basis: 100%; }
+input, textarea { width: 100%; padding: 0.7rem; font: inherit; color: var(--text); background: var(--caixa); border: 2px solid var(--vora); border-radius: 6px; }
+textarea { resize: vertical; }
+input:focus, textarea:focus { border-color: var(--primari); }
+input:user-invalid, textarea:user-invalid { border-color: var(--error); border-style: dashed; }
+input:user-invalid ~ small, textarea:user-invalid ~ small { color: var(--error); font-weight: bold; }
+
+/* ===== Tauletes ===== */
+@media (max-width: 768px) {
+  h1 { font-size: 2rem; }
+  .barra { flex-direction: column; }
+  .menu { flex-wrap: wrap; justify-content: center; }
+  .columnes { flex-direction: column; }
+  .galeria figure { flex-basis: calc((100% - 1rem) / 2); }
+  .galeria figcaption { opacity: 1; }
+}
+
+/* ===== Mòbils ===== */
+@media (max-width: 480px) {
+  h1 { font-size: 1.6rem; }
+  .contenidor { width: 94%; padding: 1rem 0; }
+  .menu { flex-direction: column; align-self: stretch; text-align: center; }
+  .presentacio { flex-direction: column-reverse; text-align: center; }
+  .presentacio img { width: 160px; }
+  .galeria figure { flex-basis: 100%; }
+  th, td { padding: 0.5rem; font-size: 0.9rem; }
+  .formulari .boto { width: 100%; }
+}
+
+/* ===== Menys moviment si l'usuari ho demana ===== */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

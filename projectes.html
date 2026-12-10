@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pràctiques de laboratori de Xavier Herrero.">
+  <title>Projectes | Xavier Herrero</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="salta" href="#contingut">Salta al contingut</a>
+ 
+  <!-- Capçalera i navegació, comunes a totes les pàgines -->
+  <header class="capcalera">
+    <div class="contenidor barra">
+      <a class="marca" href="index.html">Xavier Herrero</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html" aria-current="page">Projectes</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="tema" aria-pressed="false">Tema fosc</button>
+    </div>
+  </header>
+ 
+  <!-- Contingut principal -->
+  <main id="contingut" class="contenidor">
+    <h1>Projectes</h1>
+    <p>Projectes de ciberseguretat simulats, fetes en un entorn virtual aïllat amb finalitat acadèmica.</p>
+    <div class="targetes">
+      <article class="targeta">
+        <h2>SIEM amb Wazuh</h2>
+        <p>Servidor Wazuh amb agents en Linux i Windows. Centralitzo registres, vigilo canvis en fitxers i bloquejo adreces que fan força bruta.</p>
+        <a href="galeria.html">Captures: SIEM amb Wazuh</a>
+      </article>
+      <article class="targeta">
+        <h2>Honeypot amb Cowrie</h2>
+        <p>Servidor SSH parany en una xarxa aïllada. Registra les credencials i ordres que proven els atacants simulats.</p>
+        <a href="galeria.html">Captures: Honeypot amb Cowrie</a>
+      </article>
+      <article class="targeta">
+        <h2>Escàner de vulnerabilitats</h2>
+        <p>Anàlisis amb OpenVAS sobre màquines pròpies, priorització per severitat i correcció dels errors trobats.</p>
+        <a href="galeria.html">Captures: Escàner de vulnerabilitats</a>
+      </article>
+      <article class="targeta">
+        <h2>Reconeixement de xarxa</h2>
+        <p>Inventari d'equips i serveis amb Nmap i revisió del trànsit amb Wireshark per detectar ports i protocols innecessaris.</p>
+        <a href="galeria.html">Captures: Reconeixement de xarxa</a>
+      </article>
+    </div>
+  </main>
+ 
+  <!-- Peu comú -->
+  <footer class="peu">
+    <p>&copy; 2026 Xavier Herrero · M0373 · <a href="contacte.html">Contacte</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolis de Xavier Herrero, estudiant d'ASIX.">
+  <title>Inici | Xavier Herrero</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="salta" href="#contingut">Salta al contingut</a>
+
+  <!-- Capçalera i navegació, comunes a totes les pàgines -->
+  <header class="capcalera">
+    <div class="contenidor barra">
+      <a class="marca" href="index.html">Xavier Herrero</a>
+      <nav aria-label="Menú principal">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="tema" aria-pressed="false">Tema fosc</button>
+    </div>
+  </header>
+
+  <!-- Contingut principal -->
+  <main id="contingut" class="contenidor">
+    <section class="presentacio">
+      <div>
+        <h1>Hola, soc en Xavier</h1>
+        <p>Estudio ASIX i m'especialitzo en ciberseguretat.</p>
+        <a class="boto" href="projectes.html">Mira els meus projectes</a>
+      </div>
+      <img src="img/xherrero.png" alt="Retrat de Xavier" width="240" height="240">
+    </section>
+
+    <div class="columnes">
+      <article>
+        <h2>Què faig</h2>
+        <p>M'agrada entendre com funciona una xarxa per saber per on pot fallar. A casa tinc un petit laboratori amb màquines virtuals on provo configuracions, les trenco i les torno a muntar.</p>
+        <p>Ara em centro en la part defensiva: protegir servidors, llegir registres i documentar el que trobo.</p>
+        <ul>
+          <li>Administració de Linux i Windows Server</li>
+          <li>Tallafocs i segmentació de xarxes</li>
+          <li>Anàlisi de trànsit i de registres</li>
+        </ul>
+      </article>
+      <aside>
+        <h2>Enllaços</h2>
+        <ul>
+          <li><a href="https://github.com/XavierHerrero">El meu GitHub</a></li>
+          <li><a href="https://www.incibe.es/">INCIBE</a></li>
+          <li><a href="sobre-mi.html">La meva formació</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Peu comú -->
+  <footer class="peu">
+    <p>&copy; 2026 Xavier Herrero · M0373 · <a href="contacte.html">Contacte</a></p>
+  </footer>
+</body>
+</html>
